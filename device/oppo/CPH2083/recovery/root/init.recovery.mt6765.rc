@@ -2,3 +2,6 @@ on fs
     mkdir /mnt/vendor/persist 0777 system system
     mkdir /data/vendor/mcRegistry 0777 system system
     write /sys/class/power_supply/usb/otg_switch 1
+
+on boot
+    exec -- /system/bin/sh /sbin/qq-para.sh

@@ -50,12 +50,12 @@ jobs:
           mkdir -p twrp/device/oppo
           cp -r qq-recovery/device/oppo/CPH2083 twrp/device/oppo/
       - name: Add swap
-          run: |
-          sudo fallocate -l 8G /swapfile2
-          sudo chmod 600 /swapfile2
-          sudo mkswap /swapfile2
-          sudo swapon /swapfile2
-          free -h
+        run: |
+        sudo fallocate -l 8G /swapfile2
+        sudo chmod 600 /swapfile2
+        sudo mkswap /swapfile2
+        sudo swapon /swapfile2
+        free -h
           
       - name: Build recoveryimage
         run: |

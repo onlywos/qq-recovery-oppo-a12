@@ -1,3 +1,5 @@
+> **Warning:** This repository contains personalized fixes and tuning made specifically for my own Oppo A12 and my own setup. It is not a general release. Using it on another device or setup may break things, including boot failures. Use at your own risk; no support or guarantee is provided.
+
 # QQ Recovery — Oppo A12 (CPH2083 / OP4BFB)
 
 Custom recovery based on plain TWRP (twrp-12.1 minimal manifest),

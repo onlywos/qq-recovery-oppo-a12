@@ -16,6 +16,7 @@ done
 if [ ! -e "$PARA" ]; then
     echo "QQ para: para partition not found, skipped" >> "$LOG"
     echo "QQ para: para partition not found, skipped" > /dev/kmsg
+    echo "not-found" > /tmp/qq-para-status
     exit 0
 fi
 

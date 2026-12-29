@@ -18,7 +18,7 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
             /usr/local/share/boost /opt/hostedtoolcache \
-            /usr/share/swift /usr/local/share/powershell
+            /usr/share/swift /usr/local/share/powershell /usr/lib/jvm /opt/microsoft /usr/share/miniconda
           docker image prune -af || true
           df -h
 
@@ -45,17 +45,15 @@ jobs:
             -b twrp-12.1
           ~/bin/repo sync -c -j4 --force-sync --no-clone-bundle --no-tags
 
+      - name: Free sync metadata
+        run: |
+          rm -rf twrp/.repo
+          df -h
+
       - name: Insert device tree
         run: |
           mkdir -p twrp/device/oppo
           cp -r qq-recovery/device/oppo/CPH2083 twrp/device/oppo/
-      - name: Add swap
-        run: |
-          sudo fallocate -l 8G /swapfile2
-          sudo chmod 600 /swapfile2
-          sudo mkswap /swapfile2
-          sudo swapon /swapfile2
-          free -h
 
       - name: Build recoveryimage
         run: |

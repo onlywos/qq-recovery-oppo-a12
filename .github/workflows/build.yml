@@ -54,6 +54,7 @@ jobs:
         run: |
           mkdir -p twrp/device/oppo
           cp -r qq-recovery/device/oppo/CPH2083 twrp/device/oppo/
+          chmod +x twrp/device/oppo/CPH2083/recovery/root/sbin/*
 
       - name: Build recoveryimage
         run: |
@@ -66,8 +67,8 @@ jobs:
       - name: Package artifact
         run: |
           mkdir -p out
-          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq5.img
-          cd out && md5sum recovery-qq5.img > recovery-qq5.img.md5 && ls -l
+          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq6.img
+          cd out && md5sum recovery-qq6.img > recovery-qq6.img.md5 && ls -l
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

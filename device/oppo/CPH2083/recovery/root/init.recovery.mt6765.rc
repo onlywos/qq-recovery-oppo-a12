@@ -6,6 +6,10 @@ on fs
 on boot
     chmod 0755 /sbin/busybox
     chmod 0755 /sbin/magiskboot
+    chmod 0755 /sbin/qq-mount.sh
+    chmod 0755 /sbin/qq-fstrim.sh
+    chmod 0755 /sbin/qq-fsck.sh
+    chmod 0755 /sbin/qq-diag.sh
     exec u:r:recovery:s0 -- /system/bin/sh /sbin/qq-para.sh
 
 service qq-pstore /system/bin/sh /sbin/qq-pstore.sh

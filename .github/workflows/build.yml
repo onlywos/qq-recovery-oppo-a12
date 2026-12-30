@@ -69,8 +69,8 @@ jobs:
       - name: Package artifact
         run: |
           mkdir -p out
-          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq9.img
-          cd out && md5sum recovery-qq9.img > recovery-qq9.img.md5 && ls -l
+          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq10.img
+          cd out && md5sum recovery-qq10.img > recovery-qq10.img.md5 && ls -l
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

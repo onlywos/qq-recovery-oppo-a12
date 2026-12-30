@@ -1,8 +1,8 @@
 # mount point    fstype    device                                              flags
 /recovery          emmc      /dev/block/platform/bootdevice/by-name/recovery     flags=display="Recovery";backup=1;flashimg=1
 /boot              emmc      /dev/block/platform/bootdevice/by-name/boot         flags=display="Boot";backup=1;flashimg=1
-/vbmeta            emmc      /dev/block/platform/bootdevice/by-name/vbmeta       flags=display="Vbmeta";backup=1;flashimg=1
-/dtbo              emmc      /dev/block/platform/bootdevice/by-name/dtbo         flags=display="Dtbo";backup=1;flashimg=1
+/vbmeta            emmc      /dev/block/platform/bootdevice/by-name/vbmeta       flags=display="Vbmeta [HATI-HATI]";backup=1;flashimg=1
+/dtbo              emmc      /dev/block/platform/bootdevice/by-name/dtbo         flags=display="Dtbo [HATI-HATI]";backup=1;flashimg=1
 /para              emmc      /dev/block/platform/bootdevice/by-name/para         flags=display="Para";backup=1;flashimg=1
 /system_root       ext4      /dev/block/platform/bootdevice/by-name/system       flags=display="System";wipeingui;backup=0
 /system_image      emmc      /dev/block/by-name/system                           flags=backup=1;flashimg=1
@@ -11,11 +11,11 @@
 /vendor            ext4      /dev/block/platform/bootdevice/by-name/vendor       flags=display="Vendor";wipeingui;backup=0
 /vendor_image      emmc      /dev/block/by-name/vendor                           flags=backup=1;flashimg=1
 /metadata          emmc      /dev/block/platform/bootdevice/by-name/metadata     flags=display="Metadata";backup=1;flashimg=1
-/persist           emmc      /dev/block/platform/bootdevice/by-name/persist      flags=display="Persist";backup=1;flashimg=1
-/nvram             emmc      /dev/block/platform/bootdevice/by-name/nvram        flags=display="Nvram";backup=1;flashimg=1
-/nvdata            ext4      /dev/block/platform/bootdevice/by-name/nvdata       flags=display="Nvdata";backup=1;flashimg=1
-/nvcfg             ext4      /dev/block/platform/bootdevice/by-name/nvcfg        flags=display="Nvcfg";backup=1;flashimg=1
-/proinfo           emmc      /dev/block/platform/bootdevice/by-name/proinfo      flags=display="Proinfo";backup=1;flashimg=1
+/persist           emmc      /dev/block/platform/bootdevice/by-name/persist      flags=display="Persist [SENSITIF]";backup=1;flashimg=1
+/nvram             emmc      /dev/block/platform/bootdevice/by-name/nvram        flags=display="Nvram [SENSITIF IMEI]";backup=1;flashimg=1
+/nvdata            ext4      /dev/block/platform/bootdevice/by-name/nvdata       flags=display="Nvdata [SENSITIF IMEI]";backup=1;flashimg=1
+/nvcfg             ext4      /dev/block/platform/bootdevice/by-name/nvcfg        flags=display="Nvcfg [SENSITIF]";backup=1;flashimg=1
+/proinfo           emmc      /dev/block/platform/bootdevice/by-name/proinfo      flags=display="Proinfo [SENSITIF]";backup=1;flashimg=1
 /frp               emmc      /dev/block/platform/bootdevice/by-name/frp          flags=display="Frp";backup=1;flashimg=1
 
 # External devices

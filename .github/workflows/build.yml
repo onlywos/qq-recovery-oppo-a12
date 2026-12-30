@@ -56,6 +56,8 @@ jobs:
           cp -r qq-recovery/device/oppo/CPH2083 twrp/device/oppo/
           chmod +x twrp/device/oppo/CPH2083/recovery/root/sbin/*
 
+      - name: Patch QQ GUI buttons
+        run: python3 qq-recovery/patches/qq-gui.py twrp/bootable/recovery/gui/theme/common/portrait.xml
       - name: Build recoveryimage
         run: |
           cd twrp
@@ -67,8 +69,8 @@ jobs:
       - name: Package artifact
         run: |
           mkdir -p out
-          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq8.img
-          cd out && md5sum recovery-qq8.img > recovery-qq8.img.md5 && ls -l
+          cp twrp/out/target/product/CPH2083/recovery.img out/recovery-qq9.img
+          cd out && md5sum recovery-qq9.img > recovery-qq9.img.md5 && ls -l
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4

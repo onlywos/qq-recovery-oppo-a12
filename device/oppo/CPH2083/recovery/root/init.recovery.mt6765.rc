@@ -4,6 +4,8 @@ on fs
     write /sys/class/power_supply/usb/otg_switch 1
 
 on boot
+    chmod 0755 /sbin/busybox
+    chmod 0755 /sbin/magiskboot
     exec u:r:recovery:s0 -- /system/bin/sh /sbin/qq-para.sh
 
 service qq-pstore /system/bin/sh /sbin/qq-pstore.sh
